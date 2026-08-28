@@ -7,4 +7,3 @@ interface:
   default_prompt: "Use $codex-antigravity-session to run this task in the specified workspace."
 policy:
   allow_implicit_invocation: true
-

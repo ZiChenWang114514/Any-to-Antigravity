@@ -129,4 +129,3 @@ Verified locally on 2026-08-28 with AGY `1.1.22`: `gemini-3.7-flash-high` return
 ## License
 
 MIT. This independent adapter is not affiliated with or endorsed by Google.
-

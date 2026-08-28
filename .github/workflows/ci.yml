@@ -32,4 +32,3 @@ jobs:
             for ($attempt = 0; $attempt -lt 120 -and !(Test-Path -LiteralPath $output); $attempt++) { Start-Sleep -Milliseconds 250 }
             if (!(Test-Path -LiteralPath $output)) { throw "SVG render failed: $($case.Source)" }
           }
-

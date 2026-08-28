@@ -129,4 +129,3 @@ python .\scripts\antigravity_session.py smoke-test `
 ## 许可证
 
 MIT。本项目是独立适配器，与 Google 没有关联，也未获得 Google 的官方背书。
-

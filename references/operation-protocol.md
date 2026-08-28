@@ -28,4 +28,3 @@ Additional fields may include `requested_effort`, `actual_effort`, `tool_call_co
 - Read the actual model from the stream `init` event when `--model` is pinned.
 - Treat a successful process with a non-`SUCCESS` result event as a failed invocation.
 - Review file changes and project tests after authorized agentic work.
-

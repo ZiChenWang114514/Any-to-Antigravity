@@ -47,4 +47,3 @@ python <skill-dir>\scripts\antigravity_session.py smoke-test `
 - 默认使用 `plan` 模式；需要写入时由用户选择 `accept-edits`，高权限自动许可只能由用户明确启用。
 - 超时后检查准确 conversation ID 的状态，再决定是否继续，避免重复发送同一任务。
 - 完成编码后检查真实文件差异与项目测试，不能只依赖最终文字或退出码。
-
