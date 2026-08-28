@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 112 112" role="img" aria-labelledby="title desc">
+  <title id="title">Google Antigravity mark</title>
+  <desc id="desc">A multicolor arch derived from the official Google Antigravity product lockup.</desc>
+  <defs>
+    <linearGradient id="agy" x1="18" y1="94" x2="91" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3186FF"/>
+      <stop offset="0.38" stop-color="#00B95C"/>
+      <stop offset="0.68" stop-color="#FFE432"/>
+      <stop offset="1" stop-color="#FC413D"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="28" fill="#0B1020"/>
+  <path d="M89.7 93.7c4.67 3.5 11.67 1.17 5.25-5.25C75.7 69.78 79.78 18.45 55.87 18.45S36.03 69.78 16.78 88.45c-7 7 0.58 8.75 5.25 5.25 18.08-12.25 16.92-33.84 33.84-33.84S71.62 81.45 89.7 93.7Z" fill="url(#agy)"/>
+</svg>
+

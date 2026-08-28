@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-08-28T20:22:12+08:00",
+  "cli_version": "1.1.22",
+  "status": "passed",
+  "provider": "google-antigravity",
+  "requested_model": "gemini-3.7-flash-high",
+  "actual_model": "gemini-3.7-flash-high",
+  "new_session": true,
+  "exact_session_resume": true,
+  "isolated_git_workspace": true,
+  "tool_call_count": 0
+}

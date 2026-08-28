@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Any-to-Antigravity</title>
+  <desc id="desc">Any compatible coding harness sends a task through a Python adapter to an exact Google Antigravity CLI conversation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D19"/>
+      <stop offset="1" stop-color="#111A31"/>
+    </linearGradient>
+    <linearGradient id="agy" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#3186FF"/>
+      <stop offset="0.38" stop-color="#00B95C"/>
+      <stop offset="0.68" stop-color="#FFE432"/>
+      <stop offset="1" stop-color="#FC413D"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="760" y1="50" x2="1110" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3186FF" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#00B95C" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FC413D" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <path d="M0 328C180 287 304 370 495 329C637 298 720 224 825 193" fill="none" stroke="#3186FF" stroke-opacity="0.12" stroke-width="2"/>
+
+  <g transform="translate(58 48)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="18" letter-spacing="2">
+      <circle cx="7" cy="-6" r="6" fill="#00B95C"/>
+      <text x="24" y="0" fill="#98A6C5">GOOGLE ANTIGRAVITY CLI ADAPTER</text>
+    </g>
+    <text x="0" y="82" fill="#F8FAFF" font-size="58" font-weight="720" letter-spacing="-2">Any-to-Antigravity</text>
+    <text x="0" y="130" fill="#C9D3E8" font-size="23">Send a task from any compatible harness.</text>
+    <text x="0" y="164" fill="#C9D3E8" font-size="23">Keep the workspace, model, and exact conversation.</text>
+
+    <g transform="translate(0 216)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+      <rect width="600" height="72" rx="14" fill="#111A2B" stroke="#2A3857"/>
+      <text x="22" y="29" fill="#7FAEFF" font-size="17">$</text>
+      <text x="44" y="29" fill="#EEF3FF" font-size="17">python antigravity_session.py invoke --json</text>
+      <text x="22" y="54" fill="#8090AF" font-size="15">stream-json · explicit model · exact conversation_id</text>
+    </g>
+
+    <g transform="translate(0 316)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">
+      <text x="0" y="0" fill="#00C96B">● LIVE VERIFIED</text>
+      <text x="170" y="0" fill="#8FA0BE">AGY 1.1.22</text>
+      <text x="290" y="0" fill="#8FA0BE">GEMINI 3.7 FLASH HIGH</text>
+    </g>
+  </g>
+
+  <g transform="translate(710 38)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect width="432" height="344" rx="28" fill="#0C1324" stroke="#273657"/>
+    <ellipse cx="216" cy="172" rx="164" ry="119" fill="none" stroke="url(#orbit)" stroke-width="2"/>
+    <ellipse cx="216" cy="172" rx="112" ry="78" fill="#101A31" stroke="#314363"/>
+
+    <g transform="translate(160 112) scale(1.03)">
+      <path d="M89.7 93.7c4.67 3.5 11.67 1.17 5.25-5.25C75.7 69.78 79.78 18.45 55.87 18.45S36.03 69.78 16.78 88.45c-7 7 0.58 8.75 5.25 5.25 18.08-12.25 16.92-33.84 33.84-33.84S71.62 81.45 89.7 93.7Z" fill="url(#agy)"/>
+    </g>
+    <text x="216" y="245" text-anchor="middle" fill="#F7F9FF" font-size="20" font-weight="650">AGY CLI</text>
+    <text x="216" y="269" text-anchor="middle" fill="#8FA0BE" font-size="16">exact conversation</text>
+
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">
+      <g transform="translate(28 55)">
+        <rect width="138" height="42" rx="21" fill="#17223A" stroke="#3186FF"/>
+        <circle cx="22" cy="21" r="5" fill="#3186FF"/>
+        <text x="36" y="26" fill="#DDE7FA">ANY HARNESS</text>
+      </g>
+      <g transform="translate(278 54)">
+        <rect width="126" height="42" rx="21" fill="#17223A" stroke="#00B95C"/>
+        <circle cx="22" cy="21" r="5" fill="#00B95C"/>
+        <text x="36" y="26" fill="#DDE7FA">PYTHON</text>
+      </g>
+      <g transform="translate(257 283)">
+        <rect width="147" height="42" rx="21" fill="#17223A" stroke="#FC413D"/>
+        <circle cx="22" cy="21" r="5" fill="#FC413D"/>
+        <text x="36" y="26" fill="#DDE7FA">EXACT ID</text>
+      </g>
+    </g>
+  </g>
+</svg>

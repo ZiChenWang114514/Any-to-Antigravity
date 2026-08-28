@@ -1,0 +1,10 @@
+interface:
+  display_name: "Antigravity Session"
+  short_description: "Run and resume Google Antigravity CLI sessions"
+  icon_small: "../assets/antigravity-mark.svg"
+  icon_large: "../assets/antigravity-mark.svg"
+  brand_color: "#3186FF"
+  default_prompt: "Use $codex-antigravity-session to run this task in the specified workspace."
+policy:
+  allow_implicit_invocation: true
+

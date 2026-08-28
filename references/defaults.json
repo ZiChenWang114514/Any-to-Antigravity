@@ -1,0 +1,10 @@
+{
+  "provider": "google-antigravity",
+  "smoke_model": "gemini-3.7-flash-high",
+  "smoke_effort": "high",
+  "default_mode": "plan",
+  "invoke_timeout_seconds": 600,
+  "smoke_reply_new": "ANY_TO_ANTIGRAVITY_NEW",
+  "smoke_reply_resume": "ANY_TO_ANTIGRAVITY_RESUME"
+}
+
